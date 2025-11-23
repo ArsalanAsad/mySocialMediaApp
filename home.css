@@ -1,0 +1,30 @@
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .card {
+    background: #1e1e1e;
+    color: white;
+}
+
+.dark input, .dark textarea, .dark select {
+    background: #333;
+    color: white;
+    border-color: #555;
+}
+
+.emoji-bar span, .emoji-bar {
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.post-card img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.reaction-btn {
+    cursor: pointer;
+    font-size: 20px;
+}
